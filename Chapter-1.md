@@ -11,3 +11,9 @@ Data Science is complex and requires skills like: Programming, Math, Stats, and 
 We beleive the answer is to start with Elixir. Elixir is an exciting state-of-the-art computer language and has a growing ecosystem of [Data Science tools](https://github.com/orgs/elixir-nx/repositories).
 
 Our goal is to get as many people as possible excited about learning to program with Elixir and Livebook.
+
+## Section 1
+
+## Section 2
+
+### Section 2.1
